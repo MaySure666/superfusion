@@ -1,0 +1,8 @@
+node_modules/
+.DS_Store
+*.tgz
+*.zip
+state.json
+state.json.bad-*
+state.json.bak-*
+exports/

@@ -1,0 +1,75 @@
+{
+  "name": "local-superfusion",
+  "version": "0.2.0",
+  "private": true,
+  "description": "SuperFusion: multi-member Lead/Sidekick collaboration, channel-grouped model selection, native pre-flight question cards, and durable local state with import/export.",
+  "type": "module",
+  "main": "lib/index.js",
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "dsh": ">=0.3.0-rc.1 <0.4.0-0"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "dshGo": {
+    "v": 1,
+    "minApp": "2.3.3",
+    "title": {
+      "zh": "超融",
+      "en": "SuperFusion"
+    },
+    "icon": "robot",
+    "wants": [
+      "draft"
+    ],
+    "contributes": {
+      "composer.actions": [
+        {
+          "id": "delegate",
+          "label": {
+            "zh": "超融",
+            "en": "Fusion"
+          },
+          "icon": "robot"
+        }
+      ],
+      "panels": [
+        {
+          "id": "superfusion",
+          "title": {
+            "zh": "超融",
+            "en": "SuperFusion"
+          },
+          "icon": "robot",
+          "placement": [
+            "chat.panel",
+            "features"
+          ],
+          "presentation": "page"
+        }
+      ],
+      "settings.items": [
+        {
+          "id": "open-panel",
+          "group": "ai",
+          "kind": "panel",
+          "label": {
+            "zh": "超融",
+            "en": "SuperFusion"
+          },
+          "subtitle": {
+            "zh": "成员、模型与定时任务",
+            "en": "Members, models and schedules"
+          },
+          "icon": "robot",
+          "panel": "superfusion"
+        }
+      ]
+    }
+  }
+}
